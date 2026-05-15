@@ -1,0 +1,137 @@
+﻿<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Buscar</title>
+  </head>
+
+  <body style="font-family: cursive; background-color: #f4f7f9; margin: 0">
+    <header
+      style="background-color: #d9e8f0; text-align: center; padding: 15px"
+    >
+      <h1 style="color: #2e5266">Buscar Información</h1>
+
+      <p>Encuentra datos relacionados con el sitio y mis temas de estudio.</p>
+    </header>
+
+    <nav style="background-color: #2e5266; padding: 10px; text-align: center">
+      <a
+        href="../../index.html"
+        style="color: white; margin: 10px; text-decoration: none"
+        >Inicio</a
+      >
+
+      <a
+        href="buscar.html"
+        style="color: white; margin: 10px; text-decoration: none"
+        >Buscar</a
+      >
+
+      <a
+        href="../contacto/contacto.html"
+        style="color: white; margin: 10px; text-decoration: none"
+        >Contacto</a
+      >
+
+      <a
+        href="../horario/horario.html"
+        style="color: white; margin: 10px; text-decoration: none"
+        >Horario</a
+      >
+
+      <a
+        href="../multimedia/multimedia.html"
+        style="color: white; margin: 10px; text-decoration: none"
+        >Multimedia</a
+      >
+
+      <a
+        href="../login/login.html"
+        style="color: white; margin: 10px; text-decoration: none"
+      >
+        Login
+      </a>
+
+      <a
+        href="../formularios/formularios.html"
+        style="color: white; margin: 10px; text-decoration: none"
+      >
+        Formularios
+      </a>
+    </nav>
+
+    <main style="padding: 20px">
+      <section
+        style="background-color: white; padding: 15px; margin-bottom: 15px"
+      >
+        <h2 style="color: #2e5266">Formulario de Búsqueda</h2>
+
+        <form method="GET" action="buscar.html">
+          <label for="query">Buscar:</label>
+
+          <input
+            type="text"
+            id="query"
+            name="q"
+            placeholder="Ingrese su búsqueda"
+          />
+
+          <button type="submit">Buscar</button>
+
+          <br /><br />
+
+          <label for="correo">Correo:</label>
+
+          <input
+            type="email"
+            id="correo"
+            required
+            placeholder="Escriba su correo"
+          />
+
+          <button type="submit">Ingresar</button>
+        </form>
+      </section>
+
+      <article
+        style="background-color: white; padding: 15px; margin-bottom: 15px"
+      >
+        <h2 style="color: #2e5266">Consejos de búsqueda</h2>
+
+        <p>
+          Usa palabras clave cortas y concretas para encontrar información más
+          rápido.
+        </p>
+      </article>
+
+      <figure style="text-align: center">
+        <img
+          src="../../img/logo/busqueda.png"
+          alt="Icono de búsqueda"
+          width="180"
+        />
+
+        <figcaption>Ejemplo de contenido multimedia y búsqueda.</figcaption>
+      </figure>
+    </main>
+
+    <aside style="background-color: #d9e8f0; padding: 15px; margin: 20px">
+      <h2 style="color: #2e5266">Información adicional</h2>
+
+      <p>La búsqueda usa el método GET para que la consulta quede en la URL.</p>
+    </aside>
+
+    <footer
+      style="
+        background-color: #2e5266;
+        color: white;
+        text-align: center;
+        padding: 10px;
+      "
+    >
+      <p>Creado por Daniel Barragan Montero</p>
+
+      <p>Fundamentos Web - HTML</p>
+    </footer>
+  </body>
+</html>

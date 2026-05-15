@@ -1,0 +1,308 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Formularios</title>
+  </head>
+
+  <body style="font-family: cursive; background-color: #f4f7f9; margin: 0">
+    <header
+      style="background-color: #d9e8f0; text-align: center; padding: 15px"
+    >
+      <h1 style="color: #2e5266">Centro de Formularios</h1>
+      <p>
+        Organiza y prueba varios formularios con envío a páginas de resultados.
+      </p>
+    </header>
+
+    <nav style="background-color: #2e5266; padding: 10px; text-align: center">
+      <a
+        href="../../index.html"
+        style="color: white; margin: 10px; text-decoration: none"
+        >Inicio</a
+      >
+      <a
+        href="../buscar/buscar.html"
+        style="color: white; margin: 10px; text-decoration: none"
+        >Buscar</a
+      >
+      <a
+        href="../contacto/contacto.html"
+        style="color: white; margin: 10px; text-decoration: none"
+        >Contacto</a
+      >
+      <a
+        href="../horario/horario.html"
+        style="color: white; margin: 10px; text-decoration: none"
+        >Horario</a
+      >
+      <a
+        href="../multimedia/multimedia.html"
+        style="color: white; margin: 10px; text-decoration: none"
+        >Multimedia</a
+      >
+      <a
+        href="../login/login.html"
+        style="color: white; margin: 10px; text-decoration: none"
+        >Login</a
+      >
+      <a
+        href="formularios.html"
+        style="color: white; margin: 10px; text-decoration: none"
+        >Formularios</a
+      >
+    </nav>
+
+    <main style="padding: 20px">
+      <section
+        style="background-color: white; padding: 15px; margin-bottom: 15px"
+      >
+        <h2 style="color: #2e5266">Formulario de búsqueda</h2>
+        <p>
+          Este formulario envía una palabra clave a la página de resultados.
+        </p>
+        <form method="GET" action="resultado-busqueda.html">
+          <label for="busqueda">Palabra clave:</label>
+          <br /><br />
+          <input
+            type="text"
+            id="busqueda"
+            name="q"
+            placeholder="Ingrese texto para buscar"
+            required
+            minlength="2"
+            maxlength="30"
+            style="width: 100%; padding: 8px"
+          />
+          <br /><br />
+          <button
+            type="submit"
+            style="
+              background-color: #2e5266;
+              color: white;
+              padding: 10px;
+              border: none;
+              cursor: pointer;
+            "
+          >
+            Enviar búsqueda
+          </button>
+        </form>
+      </section>
+
+      <section
+        style="background-color: white; padding: 15px; margin-bottom: 15px"
+      >
+        <h2 style="color: #2e5266">Formulario con lista desplegable</h2>
+        <p>Selecciona un valor y envíalo a la página de resultados.</p>
+        <form method="GET" action="resultado-select.html">
+          <label for="categoria">Categoría:</label>
+          <br /><br />
+          <select
+            id="categoria"
+            name="categoria"
+            required
+            style="width: 100%; padding: 8px"
+          >
+            <option value="">-- Seleccione una categoría --</option>
+            <option value="informacion">Información</option>
+            <option value="eventos">Eventos</option>
+            <option value="recursos">Recursos</option>
+            <option value="proyectos">Proyectos</option>
+          </select>
+          <br /><br />
+          <button
+            type="submit"
+            style="
+              background-color: #2e5266;
+              color: white;
+              padding: 10px;
+              border: none;
+              cursor: pointer;
+            "
+          >
+            Enviar categoría
+          </button>
+        </form>
+      </section>
+
+      <section
+        style="background-color: white; padding: 15px; margin-bottom: 15px"
+      >
+        <h2 style="color: #2e5266">Formulario con checkboxes</h2>
+        <p>Marca una o varias opciones y envíalas a la página de resultados.</p>
+        <form method="GET" action="resultado-checkbox.html">
+          <fieldset style="border: 1px solid #d9e8f0; padding: 12px">
+            <legend>Intereses</legend>
+            <label
+              ><input type="checkbox" name="intereses[]" value="Diseño" />
+              Diseño</label
+            ><br />
+            <label
+              ><input type="checkbox" name="intereses[]" value="Programación" />
+              Programación</label
+            ><br />
+            <label
+              ><input type="checkbox" name="intereses[]" value="Multimedia" />
+              Multimedia</label
+            ><br />
+            <label
+              ><input
+                type="checkbox"
+                name="intereses[]"
+                value="Investigación"
+              />
+              Investigación</label
+            ><br />
+            <label
+              ><input type="checkbox" name="intereses[]" value="Tecnología" />
+              Tecnología</label
+            ><br />
+          </fieldset>
+          <br />
+          <button
+            type="submit"
+            style="
+              background-color: #2e5266;
+              color: white;
+              padding: 10px;
+              border: none;
+              cursor: pointer;
+            "
+          >
+            Enviar intereses
+          </button>
+        </form>
+      </section>
+
+      <section
+        style="background-color: white; padding: 15px; margin-bottom: 15px"
+      >
+        <h2 style="color: #2e5266">Formulario con fecha</h2>
+        <p>Registra una fecha usando el campo de calendario.</p>
+        <form method="GET" action="resultado-fecha.html">
+          <label for="fecha">Fecha de registro:</label>
+          <br /><br />
+          <input
+            type="date"
+            id="fecha"
+            name="fecha"
+            required
+            style="width: 100%; padding: 8px"
+          />
+          <br /><br />
+          <button
+            type="submit"
+            style="
+              background-color: #2e5266;
+              color: white;
+              padding: 10px;
+              border: none;
+              cursor: pointer;
+            "
+          >
+            Enviar fecha
+          </button>
+        </form>
+      </section>
+
+      <section
+        style="background-color: white; padding: 15px; margin-bottom: 15px"
+      >
+        <h2 style="color: #2e5266">Formulario de contacto / registro</h2>
+        <p>Envía datos textuales y de correo electrónico a otra página.</p>
+        <form method="GET" action="resultado-contacto.html">
+          <label for="nombre">Nombre completo:</label>
+          <br /><br />
+          <input
+            type="text"
+            id="nombre"
+            name="nombre"
+            placeholder="Tu nombre completo"
+            required
+            minlength="3"
+            maxlength="40"
+            style="width: 100%; padding: 8px"
+          />
+          <br /><br />
+          <label for="correo">Correo electrónico:</label>
+          <br /><br />
+          <input
+            type="email"
+            id="correo"
+            name="correo"
+            placeholder="correo@ejemplo.com"
+            required
+            style="width: 100%; padding: 8px"
+          />
+          <br /><br />
+          <label for="asunto">Asunto:</label>
+          <br /><br />
+          <input
+            type="text"
+            id="asunto"
+            name="asunto"
+            placeholder="Motivo del mensaje"
+            required
+            minlength="5"
+            maxlength="50"
+            style="width: 100%; padding: 8px"
+          />
+          <br /><br />
+          <label for="mensaje">Mensaje:</label>
+          <br /><br />
+          <textarea
+            id="mensaje"
+            name="mensaje"
+            placeholder="Escribe tu mensaje"
+            required
+            minlength="10"
+            style="width: 100%; padding: 8px; height: 100px"
+          ></textarea>
+          <br /><br />
+          <button
+            type="submit"
+            style="
+              background-color: #2e5266;
+              color: white;
+              padding: 10px;
+              border: none;
+              cursor: pointer;
+            "
+          >
+            Enviar contacto
+          </button>
+        </form>
+      </section>
+
+      <section
+        style="background-color: white; padding: 15px; margin-bottom: 15px"
+      >
+        <h2 style="color: #2e5266">Login simulado</h2>
+        <p>
+          Usa la página de inicio de sesión para enviar correo y contraseña con
+          validación.
+        </p>
+        <p>
+          <a
+            href="../login/login.html"
+            style="color: #2e5266; text-decoration: underline"
+            >Ir al formulario de login</a
+          >
+        </p>
+      </section>
+    </main>
+
+    <footer
+      style="
+        background-color: #2e5266;
+        color: white;
+        text-align: center;
+        padding: 10px;
+      "
+    >
+      <p>Creado por Daniel Barragan Montero</p>
+      <p>Fundamentos Web - Formularios</p>
+    </footer>
+  </body>
+</html>

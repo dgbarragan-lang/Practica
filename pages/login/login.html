@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Iniciar Sesión</title>
+  </head>
+
+  <body style="font-family: cursive; background-color: #f4f7f9; margin: 0">
+    <header
+      style="background-color: #d9e8f0; text-align: center; padding: 15px"
+    >
+      <h1 style="color: #2e5266">Inicio de Sesión</h1>
+
+      <p>Ingresa tu correo y contraseña para acceder al sitio.</p>
+    </header>
+
+    <nav style="background-color: #2e5266; padding: 10px; text-align: center">
+      <a
+        href="../../index.html"
+        style="color: white; margin: 10px; text-decoration: none"
+      >
+        Inicio
+      </a>
+
+      <a
+        href="../buscar/buscar.html"
+        style="color: white; margin: 10px; text-decoration: none"
+      >
+        Buscar
+      </a>
+
+      <a
+        href="../contacto/contacto.html"
+        style="color: white; margin: 10px; text-decoration: none"
+      >
+        Contacto
+      </a>
+
+      <a
+        href="../horario/horario.html"
+        style="color: white; margin: 10px; text-decoration: none"
+      >
+        Horario
+      </a>
+
+      <a
+        href="../multimedia/multimedia.html"
+        style="color: white; margin: 10px; text-decoration: none"
+      >
+        Multimedia
+      </a>
+
+      <a
+        href="../login/login.html"
+        style="color: white; margin: 10px; text-decoration: none"
+      >
+        Login
+      </a>
+
+      <a
+        href="../formularios/formularios.html"
+        style="color: white; margin: 10px; text-decoration: none"
+      >
+        Formularios
+      </a>
+    </nav>
+
+    <main style="padding: 20px">
+      <section
+        style="
+          background-color: white;
+          padding: 20px;
+          width: 350px;
+          margin: auto;
+        "
+      >
+        <h2 style="color: #2e5266; text-align: center">Ingresar</h2>
+
+        <form method="GET" action="../formularios/login-resultado.html">
+          <label for="correo">Correo electrónico:</label>
+
+          <br /><br />
+
+          <input
+            type="email"
+            id="correo"
+            name="correo"
+            placeholder="Ingrese su correo"
+            required
+            style="width: 95%; padding: 8px"
+          />
+
+          <br /><br />
+
+          <label for="clave">Contraseña:</label>
+
+          <br /><br />
+
+          <input
+            type="password"
+            id="clave"
+            name="clave"
+            placeholder="Ingrese su contraseña"
+            minlength="8"
+            maxlength="15"
+            required
+            style="width: 95%; padding: 8px"
+            pattern="(?=.*[A-Za-z])(?=.*\d)(?=.*[@$!%*?&.#_-])[A-Za-z\d@$!%*?&.#_-]{8,16}"
+            title="La contraseña debe tener mínimo 8 caracteres, una mayúscula, una minúscula, un número y un símbolo"
+          />
+
+          <br /><br />
+
+          <button
+            type="submit"
+            style="
+              background-color: #2e5266;
+              color: white;
+              padding: 10px;
+              width: 100%;
+            "
+          >
+            Iniciar Sesión
+          </button>
+        </form>
+      </section>
+    </main>
+
+    <aside style="background-color: #d9e8f0; padding: 15px; margin: 20px">
+      <h2 style="color: #2e5266">Información</h2>
+
+      <p>
+        El correo es obligatorio y la contraseña debe tener entre 8 a 15
+        caracteres.
+      </p>
+    </aside>
+
+    <footer
+      style="
+        background-color: #2e5266;
+        color: white;
+        text-align: center;
+        padding: 10px;
+      "
+    >
+      <p>Creado por Daniel Barragan Montero</p>
+
+      <p>Fundamentos Web - HTML</p>
+    </footer>
+  </body>
+</html>
+```

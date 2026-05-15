@@ -1,0 +1,310 @@
+﻿<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Horario Académico</title>
+  </head>
+
+  <body
+    style="
+      font-family: cursive;
+      background-color: #f4f7f9;
+      margin: 0;
+    "
+  >
+    <header
+      style="
+        background-color: #d9e8f0;
+        text-align: center;
+        padding: 15px;
+      "
+    >
+      <h1 style="color: #2E5266">Horario Académico</h1>
+
+      <p>
+        Mi horario de clases empieza a las 7:00 a.m. y se organiza por bloques
+        semanales.
+      </p>
+    </header>
+
+    <nav
+      style="
+        background-color: #2E5266;
+        padding: 10px;
+        text-align: center;
+      "
+    >
+      <a
+        href="../../index.html"
+        style="color: white; margin: 10px; text-decoration: none"
+      >
+        Inicio
+      </a>
+
+      <a
+        href="../buscar/buscar.html"
+        style="color: white; margin: 10px; text-decoration: none"
+      >
+        Buscar
+      </a>
+
+      <a
+        href="../contacto/contacto.html"
+        style="color: white; margin: 10px; text-decoration: none"
+      >
+        Contacto
+      </a>
+
+      <a
+        href="horario.html"
+        style="color: white; margin: 10px; text-decoration: none"
+      >
+        Horario
+      </a>
+
+      <a
+        href="../multimedia/multimedia.html"
+        style="color: white; margin: 10px; text-decoration: none"
+      >
+        Multimedia
+      </a>
+      <a
+        href="../login/login.html"
+        style="color: white; margin: 10px; text-decoration: none"
+      >
+        Login
+      </a>
+      <a
+        href="../formularios/formularios.html"
+        style="color: white; margin: 10px; text-decoration: none"
+      >
+        Formularios
+      </a>
+    </nav>
+
+    <main style="padding: 20px">
+      <section
+        style="
+          background-color: white;
+          padding: 15px;
+          margin-bottom: 15px;
+        "
+      >
+        <h2 style="color: #2E5266">Horario semanal</h2>
+
+        <table
+          border="1"
+          cellpadding="8"
+          style="
+            width: 100%;
+            text-align: center;
+            background-color: white;
+          "
+        >
+          <thead style="background-color: #d9e8f0">
+            <tr>
+              <th>Hora</th>
+              <th>Lunes</th>
+              <th>Martes</th>
+              <th>Miércoles</th>
+              <th>Jueves</th>
+              <th>Viernes</th>
+            </tr>
+          </thead>
+
+          <tbody>
+            <tr>
+              <td>07:00 - 09:00</td>
+              <td>Sistemas de Bases de Datos</td>
+              <td>Interfaces y Multimedia</td>
+              <td>Sistemas de Bases de Datos</td>
+              <td>Interfaces y Multimedia</td>
+              <td>Sistemas de Bases de Datos</td>
+            </tr>
+
+            <tr>
+              <td>09:00 - 11:00</td>
+              <td>Fundamentos de Sistemas Web</td>
+              <td>Admin. y Mantenim. de Sistemas</td>
+              <td>Fundamentos de Sistemas Web</td>
+              <td>Admin. y Mantenim. de Sistemas</td>
+              <td>Fundamentos de Sistemas Web</td>
+            </tr>
+
+            <tr>
+              <td>11:00 - 13:00</td>
+              <td>Hora libre</td>
+              <td>Salir de la Universidad</td>
+              <td>Hora libre</td>
+              <td>Salir de la Universidad</td>
+              <td>Hora libre</td>
+            </tr>
+
+            <tr>
+              <td>13:00 - 15:00</td>
+              <td>Redes de Comunicaciones</td>
+              <td>Descanso / Estudio libre</td>
+              <td>Redes de Comunicaciones</td>
+              <td>Descanso / Estudio libre</td>
+              <td>Redes de Comunicaciones</td>
+            </tr>
+
+            <tr>
+              <td>15:00 - 17:00</td>
+              <td>Salir de la Universidad</td>
+              <td>Liderazgo</td>
+              <td>Salir de la Universidad</td>
+              <td>Liderazgo</td>
+              <td>Salir de la Universidad</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+<section
+  style="
+    background-color: white;
+    padding: 15px;
+    margin-bottom: 15px;
+  "
+>
+  <h2 style="color: #2E5266">
+    Registro de clases
+  </h2>
+
+  <form method="GET" action="../buscar/buscar.html">
+    <label for="dia">
+      Día de clases:
+    </label>
+
+    <br /><br />
+
+    <input
+      type="date"
+      id="dia"
+      name="dia"
+      required
+    />
+
+    <br /><br />
+
+    <label for="hora">
+      Hora:
+    </label>
+
+    <br /><br />
+
+    <input
+      type="time"
+      id="hora"
+      name="hora"
+      required
+    />
+
+    <br /><br />
+
+    <button
+      type="submit"
+      style="
+        background-color: #2E5266;
+        color: white;
+        padding: 8px;
+      "
+    >
+      Enviar
+    </button>
+    <hr>
+  </form>
+
+  <section> 
+    <form action="#" method="post">
+    <label  for = "Asignaturas"> Asignature: </label>
+    <select id="Asignaturas" name="Asignaturas" required>
+      <option value=""> -- Seleccione una asignatura --</option>
+      <option value="Fundamentos Web"> Fundamentos Web </option>
+      <option value="Base de datos"> Base de datos </option>
+      <option value = "Mantenimiento y Administracion"> Mantenimiento y Administracion</option>
+    </select>
+    <br> <br>
+    <label for = "hora"> Hora de clases </label>
+    <input 
+    type="time" 
+    name = "hora" 
+    id = "hora" 
+    required 
+    min="08:00" 
+    max = "18:00" 
+    step="1800"
+    >
+    <button type = "submit" style="
+    background-color: #2E5266;
+    color: white;
+    padding: 8px;
+  "> Enviar </button>
+    <button type = "reset" style="
+    background-color: #2E5266;
+    color: white;
+    padding: 8px;
+  "> Resetear</button>
+    <hr>
+    <textarea name="Descripción" id="Descripción" cols="67" rows="10">Descripcion de las Clases </textarea>
+  </section>
+  </form>
+</section>
+      <article
+        style="
+          background-color: white;
+          padding: 15px;
+          margin-bottom: 15px;
+        "
+      >
+        <h2 style="color: #2E5266">Descripción del horario</h2>
+
+        <p>
+          Este horario está basado en las materias de la semana y comienza a las
+          7:00 am.
+        </p>
+      </article>
+
+      <figure style="text-align: center">
+        <img
+          src="../../img/logo/espe.png"
+          alt="Logo ESPE"
+          width="180"
+        />
+
+        <figcaption>
+          Universidad de las Fuerzas Armadas ESPE
+        </figcaption>
+      </figure>
+    </main>
+
+    <aside
+      style="
+        background-color: #d9e8f0;
+        padding: 15px;
+        margin: 20px;
+      "
+    >
+      <h2 style="color: #2E5266">Apunte</h2>
+
+      <p>
+        El horario se organiza en bloques de dos horas para facilitar la
+        planificación académica.
+      </p>
+    </aside>
+
+    <footer
+      style="
+        background-color: #2E5266;
+        color: white;
+        text-align: center;
+        padding: 10px;
+      "
+    >
+      <p>Creado por Daniel Barragan Montero</p>
+
+      <p>Fundamentos Web - HTML</p>
+    </footer>
+  </body>
+</html>
